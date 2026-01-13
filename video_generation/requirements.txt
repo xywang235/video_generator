@@ -1,0 +1,9 @@
+modelscope>=1.9.0
+modelscope[multimodal]>=1.9.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+numpy>=1.24.0
+pyyaml>=6.0
+torch>=2.0.0
+torchvision>=0.15.0
+
