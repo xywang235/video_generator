@@ -1,0 +1,48 @@
+# ModelScope 图像到视频生成项目配置文件
+
+# 模型配置
+model:
+  # 模型下载路径
+  cache_dir: "/data/oceanus_share/llm_model/"
+  
+  # 支持的模型列表（按优先级排序）
+  supported_models:
+    - "damo/Image-to-Video"
+    - "damo/i2vgen-xl"
+    - "damo/MS-Image2Video"
+  
+  # 默认使用的设备
+  default_device: "cuda"  # cuda 或 cpu
+
+# 输出配置
+output:
+  # 默认输出目录
+  default_output_dir: "output"
+  
+  # 默认视频时长（秒）
+  default_duration: 5.0
+  
+  # 默认视频格式
+  default_format: "mp4"
+  
+  # 默认帧率（None表示使用模型生成的原帧率）
+  default_fps: null
+
+# 图片处理配置
+image:
+  # 支持的最大图片尺寸
+  max_size: 1024
+  
+  # 支持的图片格式
+  supported_formats:
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".bmp"
+    - ".webp"
+
+# 日志配置
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
