@@ -1,0 +1,17 @@
+# 核心依赖
+opencv-python>=4.8.0
+pillow>=10.0.0
+# numpy 版本限制：opencv-python 4.12+ 需要 numpy < 2.3.0
+numpy>=1.24.0,<2.3.0
+pyyaml>=6.0
+
+# PyTorch 相关
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Transformers 相关（使用 AutoModel）
+transformers>=4.30.0
+accelerate>=0.20.0
+# huggingface-hub 版本限制：transformers 需要 < 1.0.0
+huggingface-hub>=0.34.0,<1.0.0
+
